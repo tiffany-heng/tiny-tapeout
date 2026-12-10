@@ -9,12 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This project generates a 640×480 VGA animation based on the “Drop” demo. A sync generator tracks the current pixel position, while a frame counter switches between eight visual scenes, including moving circles, tunnels, fractals, and the “Drop” title. The graphics are calculated as each pixel is drawn. This workshop version does not include the original demo’s music.
 
 ## How to test
 
-Explain how to use your project
+Open the project in VGA Playground and run it. The display should cycle through the eight scenes. On hardware, connect a TinyVGA PMOD and a VGA monitor, then reset the design by briefly setting rst_n low. The ui_in buttons are unused.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+- TinyVGA PMOD
+- VGA monitor
