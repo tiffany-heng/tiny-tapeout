@@ -1,19 +1,16 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
+# Animated Checkers
 
 ## How it works
 
-This project generates a 640×480 VGA animation based on the “Drop” demo. A sync generator tracks the current pixel position, while a frame counter switches between eight visual scenes, including moving circles, tunnels, fractals, and the “Drop” title. The graphics are calculated as each pixel is drawn. This workshop version does not include the original demo’s music.
+The design generates a 640×480 VGA signal and displays five moving layers of checkerboard patterns. A counter advances once per frame. Each layer uses the counter at a different speed, creating a sense of depth.
+
+The six inputs `ui_in[5:0]` control the colour of the closest layer. The other layers derive their colours from it. Some layers use pixel dithering to appear darker or partly transparent. The design has no audio output.
 
 ## How to test
 
-Open the project in VGA Playground and run it. The display should cycle through the eight scenes. On hardware, connect a TinyVGA PMOD and a VGA monitor, then reset the design by briefly setting rst_n low. The ui_in buttons are unused.
+Open the design in VGA Playground. You should see moving checkerboard layers. Toggle the `ui_in[5:0]` buttons to change their colours; `ui_in[7:6]` are unused.
+
+On hardware, connect a TinyVGA PMOD to the outputs and a VGA monitor to the PMOD. Supply the project's 25.175 MHz clock and briefly set `rst_n` low to reset the animation.
 
 ## External hardware
 
