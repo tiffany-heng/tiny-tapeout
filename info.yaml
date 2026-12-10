@@ -1,7 +1,7 @@
 
 # Tiny Tapeout project information
 project:
-  title:        "tinytapeoutdrop"      # Project title
+  title:        "tinytapeoutcheckers"      # Project title
   author:       "tiffany_heng"      # Your name
   discord:      "bonitaflakes"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "a cool vga demo"      # One line description of what your project does
